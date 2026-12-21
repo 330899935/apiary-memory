@@ -4,6 +4,7 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/330899935/apiary-memory)
 [![330899935/apiary-memory MCP server](https://glama.ai/mcp/servers/330899935/apiary-memory/badges/score.svg)](https://glama.ai/mcp/servers/330899935/apiary-memory)
+[![ClaudeRules Top MCP contest](https://clauderules.net/api/badge/contest/io-github-330899935-apiary-memory)](https://clauderules.net/contest?utm_source=github_readme&utm_medium=badge&utm_campaign=top_mcp&entry=io-github-330899935-apiary-memory)
 
 <sub>English · [中文 README / 中文官网](https://hello-fengchao.com/)</sub>
 
