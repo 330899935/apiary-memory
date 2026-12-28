@@ -5,6 +5,7 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/330899935/apiary-memory)
 [![330899935/apiary-memory MCP server](https://glama.ai/mcp/servers/330899935/apiary-memory/badges/score.svg)](https://glama.ai/mcp/servers/330899935/apiary-memory)
 [![ClaudeRules Top MCP contest](https://clauderules.net/api/badge/contest/io-github-330899935-apiary-memory)](https://clauderules.net/contest?utm_source=github_readme&utm_medium=badge&utm_campaign=top_mcp&entry=io-github-330899935-apiary-memory)
+[![Listed on clauderules.net](https://clauderules.net/api/badge/io-github-330899935-apiary-memory)](https://clauderules.net/mcp/io-github-330899935-apiary-memory?utm_source=badge&utm_medium=referral&utm_campaign=io-github-330899935-apiary-memory)
 
 <sub>English · [中文 README / 中文官网](https://hello-fengchao.com/)</sub>
 
@@ -24,7 +25,7 @@ belongs to you rather than to whichever assistant you happen to be using this mo
 | **Needs the internet?** | Not to store or search. Only to install or update, and optionally if you connect a cloud model. |
 | **Price** | Free to download. Desktop app: 7-day full trial, then read-only until a paid licence — your memory stays readable and exportable the whole time. iOS app: free, no in-app purchase, no login. |
 | **Install** | `pip install apiary-memory` · [Mac App Store](https://apps.apple.com/app/id6806992983) · [iOS App Store](https://apps.apple.com/app/id6816318170) |
-| **Current versions** | PyPI `0.2.5` · desktop app `1.6.0` · iOS app `1.6.0` |
+| **Current versions** | PyPI `0.2.5` · desktop app `1.6.0` · iOS app `1.6.1` |
 | **Docs for humans** | <https://hello-fengchao.com> |
 | **Docs for AI readers** | <https://hello-fengchao.com/llms.txt> — what this is *and is not*, on one page |
 
